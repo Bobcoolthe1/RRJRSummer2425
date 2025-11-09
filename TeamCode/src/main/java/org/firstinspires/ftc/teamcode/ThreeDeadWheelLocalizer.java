@@ -21,9 +21,10 @@ import org.firstinspires.ftc.teamcode.messages.ThreeDeadWheelInputsMessage;
 @Config
 public final class ThreeDeadWheelLocalizer implements Localizer {
     public static class Params {
-        public double par0YTicks = -3160.03690657666; // y position of the first parallel encoder (in tick units)
-        public double par1YTicks = 3055.7349070233017; // y position of the second parallel encoder (in tick units)
-        public double perpXTicks = 3157.6156847011084; // x position of the perpendicular encoder (in tick units)
+        //TODO: Make sure to edit these varibles under the angular ramp logger
+        public double par0YTicks = 1712.0069865476178; // y position of the first parallel encoder (in tick units)
+        public double par1YTicks = -1484.3769422949913; // y position of the second parallel encoder (in tick units)
+        public double perpXTicks = -3271.897824880727; // x position of the perpendicular encoder (in tick units)
     }
 
     public static Params PARAMS = new Params();
@@ -40,7 +41,7 @@ public final class ThreeDeadWheelLocalizer implements Localizer {
         // TODO: make sure your config has **motors** with these names (or change them)
         //   the encoders should be plugged into the slot matching the named motor
         //   see https://ftc-docs.firstinspires.org/en/latest/hardware_and_software_configuration/configuring/index.html
-        par0 = new OverflowEncoder(new RawEncoder(hardwareMap.get(DcMotorEx.class, "FL")));
+        par0 = new OverflowEncoder(new RawEncoder(hardwareMap.get(DcMotorEx.class, "BR")));
         par1 = new OverflowEncoder(new RawEncoder(hardwareMap.get(DcMotorEx.class, "FR")));
         perp = new OverflowEncoder(new RawEncoder(hardwareMap.get(DcMotorEx.class, "BL")));
 
